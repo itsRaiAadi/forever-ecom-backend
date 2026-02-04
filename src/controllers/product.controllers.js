@@ -41,7 +41,6 @@ export const productController = async (req, res) => {
 };
 
 // Get Home Page Data
-
 export const getHomePageData = async (req, res) => {
   try {
     const [latestCollections, bestSellers] = await Promise.all([
